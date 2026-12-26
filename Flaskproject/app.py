@@ -36,6 +36,15 @@ def api():
 
     return jsonify(data)
 
+@app.route('/todo', methods=['GET', 'POST'])
+def todo():
+    if request.method == 'POST':
+        item_name = request.form['item_name']
+        item_description = request.form['item_description']
+
+        return "To-Do Item Submitted Successfully"
+
+    return render_template('todo.html')
 
 # Route 3: Submit form data to MongoDB
 @app.route('/submit', methods=['POST'])

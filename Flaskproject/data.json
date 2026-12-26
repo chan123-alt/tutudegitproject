@@ -8,5 +8,15 @@
         "id": 2,
         "name": "Amit",
         "age": 24
+    },
+    {
+        "id": 2,
+        "name": "Chandra",
+        "course": "Flask"
+    },
+    {
+        "id": 3,
+        "name": "Amit",
+        "course": "MongoDB"
     }
 ]
